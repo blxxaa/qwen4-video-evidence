@@ -1,0 +1,175 @@
+{
+  "video": "demo/demo_screen_recording.mp4",
+  "questions": "demo/demo_questions.txt",
+  "model": "qwen4-35b-a3b-basalt",
+  "api_url": "http://127.0.0.1:18080/v1/chat/completions",
+  "round1_grid": "round1_grid.jpg",
+  "round1_max_gap_seconds": 1.2,
+  "stages": [
+    {
+      "stage_id": "S1",
+      "first_frame_id": "F01",
+      "stable_frame_id": "F05",
+      "mapped_time_text": "0.20秒",
+      "mapped_midpoint": 0.2,
+      "description": "蓝色标题栏配置页，白色卡片展示 Runtime Parameters 运行参数"
+    },
+    {
+      "stage_id": "S2",
+      "first_frame_id": "F07",
+      "stable_frame_id": "F11",
+      "mapped_time_text": "5.60–6.00秒",
+      "mapped_midpoint": 5.8,
+      "description": "深色终端验证运行页，进度条推进至 100% 并显示验证完成摘要"
+    },
+    {
+      "stage_id": "S3",
+      "first_frame_id": "F13",
+      "stable_frame_id": "F17",
+      "mapped_time_text": "11.80–12.20秒",
+      "mapped_midpoint": 12.0,
+      "description": "绿色标题栏发布总结页，Package Artifact Checklist 清单及 STATUS: READY 按钮"
+    }
+  ],
+  "fields": [
+    {
+      "id": "T1",
+      "question": "配置界面中 context_limit 冒号后面的数值",
+      "final_answer": "8192",
+      "source_mode": "round1",
+      "cited_frame_id": "F01",
+      "cited_pts": 0.2,
+      "evidence_image": "cited_evidence/T1_F01_0.20s.jpg",
+      "reason": "配置界面 context_limit: 后清晰显示 8192",
+      "round1_answer": "8192",
+      "reframe_summary": {
+        "triggered": false,
+        "locate_fallback_used": false,
+        "locate_fallback_evidence": null,
+        "envelope_frames": null,
+        "window_seconds": null,
+        "first_hit_batch": null,
+        "first_hit_cumulative_seconds": null,
+        "early_stop_enabled": false,
+        "early_stopped": false,
+        "stopped_at_batch": 0,
+        "planned_batch_count": 0,
+        "saved_batches": 0,
+        "batch_count": 0,
+        "reframe_total_seconds": 0.0
+      }
+    },
+    {
+      "id": "T2",
+      "question": "终端里进度到达 100% 后的汇总结果短语（如 XX passed）",
+      "final_answer": "12 passed",
+      "source_mode": "round1",
+      "cited_frame_id": "F11",
+      "cited_pts": 10.6,
+      "evidence_image": "cited_evidence/T2_F11_10.60s.jpg",
+      "reason": "进度 100% 后黄色行 summary: 12 passed，汇总短语为 12 passed",
+      "round1_answer": "12 passed",
+      "reframe_summary": {
+        "triggered": false,
+        "locate_fallback_used": false,
+        "locate_fallback_evidence": null,
+        "envelope_frames": null,
+        "window_seconds": null,
+        "first_hit_batch": null,
+        "first_hit_cumulative_seconds": null,
+        "early_stop_enabled": false,
+        "early_stopped": false,
+        "stopped_at_batch": 0,
+        "planned_batch_count": 0,
+        "saved_batches": 0,
+        "batch_count": 0,
+        "reframe_total_seconds": 0.0
+      }
+    },
+    {
+      "id": "T3",
+      "question": "发布摘要页里 release_tag 冒号后面的版本号字符串",
+      "final_answer": "v0.1.0-exp",
+      "source_mode": "round1",
+      "cited_frame_id": "F16",
+      "cited_pts": 14.4,
+      "evidence_image": "cited_evidence/T3_F16_14.40s.jpg",
+      "reason": "发布摘要页 release_tag: 后清晰显示 v0.1.0-exp",
+      "round1_answer": "v0.1.0-exp",
+      "reframe_summary": {
+        "triggered": false,
+        "locate_fallback_used": false,
+        "locate_fallback_evidence": null,
+        "envelope_frames": null,
+        "window_seconds": null,
+        "first_hit_batch": null,
+        "first_hit_cumulative_seconds": null,
+        "early_stop_enabled": false,
+        "early_stopped": false,
+        "stopped_at_batch": 0,
+        "planned_batch_count": 0,
+        "saved_batches": 0,
+        "batch_count": 0,
+        "reframe_total_seconds": 0.0
+      }
+    },
+    {
+      "id": "T4",
+      "question": "发布摘要页中短暂出现的黄色横幅提示语（完整逐字抄录，包含 STATUS:）",
+      "final_answer": "STATUS: READY",
+      "source_mode": "round1",
+      "cited_frame_id": "F17",
+      "cited_pts": 15.2,
+      "evidence_image": "cited_evidence/T4_F17_15.20s.jpg",
+      "reason": "黄色横幅完整文字为 STATUS: READY",
+      "round1_answer": "STATUS: READY",
+      "reframe_summary": {
+        "triggered": false,
+        "locate_fallback_used": false,
+        "locate_fallback_evidence": null,
+        "envelope_frames": null,
+        "window_seconds": null,
+        "first_hit_batch": null,
+        "first_hit_cumulative_seconds": null,
+        "early_stop_enabled": false,
+        "early_stopped": false,
+        "stopped_at_batch": 0,
+        "planned_batch_count": 0,
+        "saved_batches": 0,
+        "batch_count": 0,
+        "reframe_total_seconds": 0.0
+      }
+    }
+  ],
+  "timing": {
+    "round1_prep_seconds": 0.496,
+    "round1_model_seconds": 5.868,
+    "round1_total_seconds": 6.364,
+    "reframe_total_seconds": 0.0,
+    "end_to_end_seconds": 6.364
+  },
+  "usage": {
+    "stage_call": {
+      "prompt_tokens": 2403,
+      "completion_tokens": 392,
+      "total_tokens": 2795,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 300
+      }
+    },
+    "round1_text_call": {
+      "prompt_tokens": 4557,
+      "completion_tokens": 416,
+      "total_tokens": 4973,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 294
+      }
+    }
+  }
+}

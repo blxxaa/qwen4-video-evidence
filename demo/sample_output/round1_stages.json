@@ -1,0 +1,43 @@
+{
+  "model": "qwen4-35b-a3b-basalt",
+  "stage_query_seconds": 2.79,
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2403,
+    "completion_tokens": 392,
+    "total_tokens": 2795,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 300
+    }
+  },
+  "raw_reply": "S1 | F01 | F05 | 蓝色标题栏配置页，白色卡片展示 Runtime Parameters 运行参数\nS2 | F07 | F11 | 深色终端验证运行页，进度条推进至 100% 并显示验证完成摘要\nS3 | F13 | F17 | 绿色标题栏发布总结页，Package Artifact Checklist 清单及 STATUS: READY 按钮",
+  "stages": [
+    {
+      "stage_id": "S1",
+      "first_frame_id": "F01",
+      "stable_frame_id": "F05",
+      "mapped_time_text": "0.20秒",
+      "mapped_midpoint": 0.2,
+      "description": "蓝色标题栏配置页，白色卡片展示 Runtime Parameters 运行参数"
+    },
+    {
+      "stage_id": "S2",
+      "first_frame_id": "F07",
+      "stable_frame_id": "F11",
+      "mapped_time_text": "5.60–6.00秒",
+      "mapped_midpoint": 5.8,
+      "description": "深色终端验证运行页，进度条推进至 100% 并显示验证完成摘要"
+    },
+    {
+      "stage_id": "S3",
+      "first_frame_id": "F13",
+      "stable_frame_id": "F17",
+      "mapped_time_text": "11.80–12.20秒",
+      "mapped_midpoint": 12.0,
+      "description": "绿色标题栏发布总结页，Package Artifact Checklist 清单及 STATUS: READY 按钮"
+    }
+  ]
+}

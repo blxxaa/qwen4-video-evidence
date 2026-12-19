@@ -1,0 +1,54 @@
+{
+  "text_prep_seconds": 0.097,
+  "max_dim": 960,
+  "images": [
+    {
+      "stage_id": "S1",
+      "frame_id": "F01",
+      "pts": 0.2,
+      "filename": "S1_F01.jpg"
+    },
+    {
+      "stage_id": "S1",
+      "frame_id": "F03",
+      "pts": 2.6,
+      "filename": "S1_F03.jpg"
+    },
+    {
+      "stage_id": "S1",
+      "frame_id": "F05",
+      "pts": 4.8,
+      "filename": "S1_F05.jpg"
+    },
+    {
+      "stage_id": "S2",
+      "frame_id": "F09",
+      "pts": 8.2,
+      "filename": "S2_F09.jpg"
+    },
+    {
+      "stage_id": "S2",
+      "frame_id": "F11",
+      "pts": 10.6,
+      "filename": "S2_F11.jpg"
+    },
+    {
+      "stage_id": "S2",
+      "frame_id": "F12",
+      "pts": 11.8,
+      "filename": "S2_F12.jpg"
+    },
+    {
+      "stage_id": "S3",
+      "frame_id": "F16",
+      "pts": 14.4,
+      "filename": "S3_F16.jpg"
+    },
+    {
+      "stage_id": "S3",
+      "frame_id": "F17",
+      "pts": 15.2,
+      "filename": "S3_F17.jpg"
+    }
+  ]
+}

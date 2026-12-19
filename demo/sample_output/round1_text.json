@@ -1,0 +1,39 @@
+{
+  "model": "qwen4-35b-a3b-basalt",
+  "text_query_seconds": 3.078,
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 4557,
+    "completion_tokens": 416,
+    "total_tokens": 4973,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 294
+    }
+  },
+  "raw_reply": "T1 | 8192 | F01 | 配置界面 context_limit: 后清晰显示 8192\nT2 | 12 passed | F11 | 进度 100% 后黄色行 summary: 12 passed，汇总短语为 12 passed\nT3 | v0.1.0-exp | F16 | 发布摘要页 release_tag: 后清晰显示 v0.1.0-exp\nT4 | STATUS: READY | F17 | 黄色横幅完整文字为 STATUS: READY",
+  "parsed": {
+    "T1": {
+      "answer": "8192",
+      "frame_id": "F01",
+      "reason": "配置界面 context_limit: 后清晰显示 8192"
+    },
+    "T2": {
+      "answer": "12 passed",
+      "frame_id": "F11",
+      "reason": "进度 100% 后黄色行 summary: 12 passed，汇总短语为 12 passed"
+    },
+    "T3": {
+      "answer": "v0.1.0-exp",
+      "frame_id": "F16",
+      "reason": "发布摘要页 release_tag: 后清晰显示 v0.1.0-exp"
+    },
+    "T4": {
+      "answer": "STATUS: READY",
+      "frame_id": "F17",
+      "reason": "黄色横幅完整文字为 STATUS: READY"
+    }
+  }
+}

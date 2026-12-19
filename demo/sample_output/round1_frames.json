@@ -1,0 +1,155 @@
+{
+  "video": "demo/demo_screen_recording.mp4",
+  "size_wh": [
+    1280,
+    720
+  ],
+  "fps": 30.0,
+  "duration_seconds": 18.0,
+  "frame_count": 20,
+  "max_gap_seconds": 1.2,
+  "prepare_seconds": 0.399,
+  "grid_image": "round1_grid.jpg",
+  "frames": [
+    {
+      "frame_id": "F01",
+      "filename": "F01.jpg",
+      "frame_idx": 6,
+      "pts": 0.2,
+      "reason": "uniform"
+    },
+    {
+      "frame_id": "F02",
+      "filename": "F02.jpg",
+      "frame_idx": 42,
+      "pts": 1.4,
+      "reason": "uniform"
+    },
+    {
+      "frame_id": "F03",
+      "filename": "F03.jpg",
+      "frame_idx": 78,
+      "pts": 2.6,
+      "reason": "uniform"
+    },
+    {
+      "frame_id": "F04",
+      "filename": "F04.jpg",
+      "frame_idx": 108,
+      "pts": 3.6,
+      "reason": "uniform"
+    },
+    {
+      "frame_id": "F05",
+      "filename": "F05.jpg",
+      "frame_idx": 144,
+      "pts": 4.8,
+      "reason": "uniform"
+    },
+    {
+      "frame_id": "F06",
+      "filename": "F06.jpg",
+      "frame_idx": 168,
+      "pts": 5.6,
+      "reason": "before_cut@6.00s"
+    },
+    {
+      "frame_id": "F07",
+      "filename": "F07.jpg",
+      "frame_idx": 180,
+      "pts": 6.0,
+      "reason": "uniform"
+    },
+    {
+      "frame_id": "F08",
+      "filename": "F08.jpg",
+      "frame_idx": 216,
+      "pts": 7.2,
+      "reason": "uniform"
+    },
+    {
+      "frame_id": "F09",
+      "filename": "F09.jpg",
+      "frame_idx": 246,
+      "pts": 8.2,
+      "reason": "uniform"
+    },
+    {
+      "frame_id": "F10",
+      "filename": "F10.jpg",
+      "frame_idx": 282,
+      "pts": 9.4,
+      "reason": "uniform"
+    },
+    {
+      "frame_id": "F11",
+      "filename": "F11.jpg",
+      "frame_idx": 318,
+      "pts": 10.6,
+      "reason": "uniform"
+    },
+    {
+      "frame_id": "F12",
+      "filename": "F12.jpg",
+      "frame_idx": 354,
+      "pts": 11.8,
+      "reason": "uniform"
+    },
+    {
+      "frame_id": "F13",
+      "filename": "F13.jpg",
+      "frame_idx": 366,
+      "pts": 12.2,
+      "reason": "after_cut@12.00s"
+    },
+    {
+      "frame_id": "F14",
+      "filename": "F14.jpg",
+      "frame_idx": 384,
+      "pts": 12.8,
+      "reason": "uniform"
+    },
+    {
+      "frame_id": "F15",
+      "filename": "F15.jpg",
+      "frame_idx": 420,
+      "pts": 14.0,
+      "reason": "uniform"
+    },
+    {
+      "frame_id": "F16",
+      "filename": "F16.jpg",
+      "frame_idx": 432,
+      "pts": 14.4,
+      "reason": "before_cut@14.80s"
+    },
+    {
+      "frame_id": "F17",
+      "filename": "F17.jpg",
+      "frame_idx": 456,
+      "pts": 15.2,
+      "reason": "uniform"
+    },
+    {
+      "frame_id": "F18",
+      "filename": "F18.jpg",
+      "frame_idx": 468,
+      "pts": 15.6,
+      "reason": "before_cut@16.00s"
+    },
+    {
+      "frame_id": "F19",
+      "filename": "F19.jpg",
+      "frame_idx": 492,
+      "pts": 16.4,
+      "reason": "uniform"
+    },
+    {
+      "frame_id": "F20",
+      "filename": "F20.jpg",
+      "frame_idx": 522,
+      "pts": 17.4,
+      "reason": "uniform"
+    }
+  ]
+}
